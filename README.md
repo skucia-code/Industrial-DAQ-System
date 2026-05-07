@@ -21,3 +21,6 @@ A robust Data Acquisition (DAQ) system integrating an **Arduino Uno** microcontr
 3. Install the required Python dependencies:
    ```bash
    pip install pyserial matplotlib
+
+   ## 🔌 Connection Diagram
+![Wiring Diagram](docs/wiring_diagram.png)
